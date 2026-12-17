@@ -24,7 +24,14 @@ I build products end to end: Node.js and Python APIs, React and Next.js frontend
 | ⚖️ **[LegalMind](https://github.com/muhammadsaadyahya/LegalMind)** | Legal practice management system (solo): role-based access, real-time lawyer-client chat and RAG over legal PDFs. | MERN, Redux Toolkit, Socket.io, Gemini, Pinecone |
 | 🏋️ **[AI FitMate](https://github.com/muhammadsaadyahya/ai_fitmate)** | Final Year Project (team of 3). I built the Django REST backend and the bicep curl, squat and high-knees trackers. | Django REST, Firebase, MediaPipe, OpenCV, Flutter |
 
-**More:** [Vidly](https://github.com/muhammadsaadyahya/vidly) (MERN rental app with tests) · [Llama 3.1 Medical Fine-Tune](https://github.com/muhammadsaadyahya/llama3.1-medical-qa-finetune) (Unsloth QLoRA) · [Voice Assistant](https://github.com/muhammadsaadyahya/voice-assistant-whisper-llama) (Whisper + Llama) · [CareAtHome](https://github.com/muhammadsaadyahya/CareAtHome) (Android, team project)
+### More Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🎬 **[Vidly](https://github.com/muhammadsaadyahya/vidly)** | Movie rental app with JWT login, admin roles and tests. | React, Node.js, Express, MongoDB, Jest |
+| 🩺 **[Llama 3.1 Medical Fine-Tune](https://github.com/muhammadsaadyahya/llama3.1-medical-qa-finetune)** | Llama 3.1 8B fine-tuned on medical Q&A and exported to GGUF. | Unsloth, QLoRA, PyTorch |
+| 🗣️ **[Voice Assistant](https://github.com/muhammadsaadyahya/voice-assistant-whisper-llama)** | Voice chatbot: speech to text, a Llama reply, then speech back. | Whisper, Groq, gTTS, Gradio |
+| 🩹 **[CareAtHome](https://github.com/muhammadsaadyahya/CareAtHome)** | Android home-healthcare app (team project). I built the login, patient-doctor chat and AI health chat. | Kotlin, Firebase, Gemini |
 
 ---
 
