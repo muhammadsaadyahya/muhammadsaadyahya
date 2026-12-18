@@ -1,14 +1,14 @@
 # Hi, I'm Muhammad Saad Yahya 👋
 
-**Software Engineer** · Backend, Full-Stack and AI · FAST-NUCES Computer Science graduate (2026, CGPA 3.60) · Lahore, Pakistan
+**Software Engineer** · Full-stack web apps and AI features · FAST-NUCES Computer Science graduate (2026, CGPA 3.60) · Lahore, Pakistan
 
-I build products end to end: Node.js and Python APIs, React and Next.js frontends, and AI features that are tested before I trust them.
+I build web apps end to end with React, Next.js, Node.js and Python, and AI features that are tested before they ship.
 
 - 💼 **Previously Associate Software Engineer at Ilmversity** (Jul to Nov 2026), working on Da1Timetable, an automated timetabling SaaS for schools. **400+ commits in 4 months**, including:
   - a scheduling solver made **10x faster** (4m 46s → 28s, proven optimal)
   - an Excel bulk import made **15x faster** (15 min → 1 min)
   - an event-driven email automation engine, co-built with a teammate
-- 🔎 **Open to** backend, full-stack and AI engineering roles, available immediately
+- 🔎 **Open to** AI engineer, full-stack and backend roles, available immediately
 - 📫 [LinkedIn](https://www.linkedin.com/in/muhammadsaadyahya) · muhammadsaadyahya60@gmail.com
 
 ---
@@ -17,12 +17,12 @@ I build products end to end: Node.js and Python APIs, React and Next.js frontend
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🏥 **[Clinic Receptionist](https://github.com/muhammadsaadyahya/clinic-receptionist)** | WhatsApp agent that books, moves and cancels appointments in English, Urdu and Roman Urdu, with a staff dashboard. The LLM proposes, Python decides, and the database prevents double bookings. | LangGraph, FastAPI, Next.js, TypeScript, n8n |
-| 🎓 **[LectureMap](https://github.com/muhammadsaadyahya/lecture-map)** | Searches a 22-hour lecture playlist and plays the video from the second a topic is explained. Answers cite checked timestamps. | Python, Qdrant, hybrid search (dense + BM25), Groq |
-| 🎙️ **[SpeakRight](https://github.com/muhammadsaadyahya/SpeakRight)** | Voice interview coach: spoken mock interviews with feedback on content and delivery. | Flutter, FastAPI, Whisper, Silero VAD |
-| 📄 **[Resume Evaluator](https://github.com/muhammadsaadyahya/resume-evaluator)** | Scores a resume against a job post and backs every matched skill with an exact quote from the resume. | FastAPI, Pydantic, Groq |
-| ⚖️ **[LegalMind](https://github.com/muhammadsaadyahya/LegalMind)** | Legal practice management system (solo): role-based access, real-time lawyer-client chat and RAG over legal PDFs. | MERN, Redux Toolkit, Socket.io, Gemini, Pinecone |
-| 🏋️ **[AI FitMate](https://github.com/muhammadsaadyahya/ai_fitmate)** | Final Year Project (team of 3). I built the Django REST backend and the bicep curl, squat and high-knees trackers. | Django REST, Firebase, MediaPipe, OpenCV, Flutter |
+| ⚖️ **[LegalMind](https://github.com/muhammadsaadyahya/LegalMind)** | Legal practice management app (solo): cases, documents, roles for clients, lawyers and admins, and real-time chat, with AI answers from legal PDFs. | React, Redux Toolkit, Node.js, Express, MongoDB, Socket.io, Gemini, Pinecone |
+| 🏥 **[Clinic Receptionist](https://github.com/muhammadsaadyahya/clinic-receptionist)** | Appointment system for a clinic: a Next.js staff dashboard and FastAPI backend, with a WhatsApp AI agent that books, moves and cancels appointments in English, Urdu and Roman Urdu. The database prevents double bookings. | Next.js, TypeScript, FastAPI, LangGraph, n8n |
+| 🎓 **[LectureMap](https://github.com/muhammadsaadyahya/lecture-map)** | React app that searches a 22-hour lecture playlist and plays the video from the second a topic is explained. AI answers cite checked timestamps. | React, TypeScript, FastAPI, Qdrant, Groq |
+| 🎙️ **[SpeakRight](https://github.com/muhammadsaadyahya/SpeakRight)** | Mobile interview coach: spoken mock interviews with feedback on content and delivery. | Flutter, FastAPI, Whisper, Silero VAD |
+| 🏋️ **[AI FitMate](https://github.com/muhammadsaadyahya/ai_fitmate)** | Fitness app, Final Year Project (team of 3). I built the Django REST backend and the bicep curl, squat and high-knees trackers. | Flutter, Django REST, Firebase, MediaPipe, OpenCV |
+| 📄 **[Resume Evaluator](https://github.com/muhammadsaadyahya/resume-evaluator)** | Web tool that scores resumes against a job post and backs every matched skill with an exact quote from the resume. | FastAPI, JavaScript, Pydantic, Groq |
 
 ### More Projects
 
